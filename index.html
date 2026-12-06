@@ -46,7 +46,25 @@ a{text-decoration:none;color:#fff}
 <img src="accessories.jpg" alt="Accessories"><b>Braai Accessories</b><small>Shop Now →</small></a>
 
 <a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20I%20want%20Braai%20Meat">
-<img src="braai.jpg" alt="Braai Meat"><b>Braai Meat</b
+<img src="braai.jpg" alt="Braai Meat"><b>Braai Meat</b><small>Shop Now →</small></a>
+
+<a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20I%20want%20Boerewors">
+<img src="boerewors.jpg" alt="Boerewors"><b>Boerewors</b><small>Shop Now →</small></a>
+
+<a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20I%20want%20Platters">
+<img src="platters.jpg" alt="Platters"><b>Platters</b><small>Shop Now →</small></a>
+
+</div>
+</div>
+
+<div style="padding:0 14px 18px">
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+
+<a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20I%20want%20Sweets">
+<img src="sweets.jpg" alt="Sweets"><b>Children's Party Sweets</b><small>Shop Now →</small></a>
+
+<a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20I%20want%20Water">
+<img src="water.png" alt="Water"><b>Water Purification</b><small>Shop Now →</small></a>
 <a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20Corporate%20Gifts">
 <img src="gift.jpg" alt="Gifts"><b>Corporate Gifts</b><small>Shop Now →</small></a>
 
@@ -64,4 +82,26 @@ a{text-decoration:none;color:#fff}
 
 <div style="padding:10px 14px 20px;text-align:center">
 <h3 style="margin-bottom:8px">Why Bricyn?</h3>
-<p style="color:#ccc;font-size:14px">✅ Fresh Daily
+<p style="color:#ccc;font-size:14px">✅ Fresh Daily &nbsp; ✅ Durban Based &nbsp; ✅ Fast WhatsApp Ordering</p>
+</div>
+
+<div style="padding:20px 14px;text-align:center;font-size:13px;color:#ccc;background:#1a0f08">
+<b style="color:#fff;font-size:16px">BRICYN BRAAI</b><br>
+Biltong & Boerie Rolls | Durban, KZN<br><br>
+📞 075 121 0800<br>
+📍 Durban, KwaZulu-Natal<br><br>
+© 2026 Bricyn Braai. All Rights Reserved.
+</div>
+<a id="waBtn" href="https://wa.me/27751210800?text=Hi%20Bricyn%20Braai!%20I%20want%20to%20order" style="position:fixed;bottom:20px;right:20px;width:60px;height:60px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px;z-index:999;box-shadow:0 4px 15px rgba(0,0,0,.5);cursor:grab;touch-action:none">💬</a>
+<script>
+let btn=document.getElementById('waBtn');
+let x=0,y=0,sx=0,sy=0,drag=false;
+btn.addEventListener('touchstart',e=>{drag=true;let t=e.touches[0];sx=t.clientX;sy=t.clientY;x=btn.offsetLeft;y=btn.offsetTop;});
+btn.addEventListener('touchmove',e=>{if(!drag)return;e.preventDefault();let t=e.touches[0];btn.style.left=(x+t.clientX-sx)+'px';btn.style.top=(y+t.clientY-sy)+'px';btn.style.right='auto';btn.style.bottom='auto';},{passive:false});
+btn.addEventListener('touchend',()=>drag=false);
+btn.addEventListener('mousedown',e=>{drag=true;sx=e.clientX;sy=e.clientY;x=btn.offsetLeft;y=btn.offsetTop;});
+document.addEventListener('mousemove',e=>{if(!drag)return;btn.style.left=(x+e.clientX-sx)+'px';btn.style.top=(y+e.clientY-sy)+'px';btn.style.right='auto';btn.style.bottom='auto';});
+document.addEventListener('mouseup',()=>drag=false);
+</script>
+</body>
+</html>
