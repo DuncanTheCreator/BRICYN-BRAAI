@@ -11,15 +11,15 @@ a{text-decoration:none;color:#fff}
 .top{background:#1a0f08;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:99}
 .logo{font-weight:900;font-size:20px;color:#ffb300}
 .btn{background:#ffb300;color:#000;padding:10px 16px;border-radius:20px;font-weight:700;font-size:14px}
-.hero{background-image:url('hero.png');background-size:cover;background-position:center;position:relative;padding:50px 14px;text-align:center}
-.hero::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.55)}
+.hero{background-image:url('biltong.jpg');background-size:cover;background-position:center;position:relative;padding:60px 14px;text-align:center;min-height:320px;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.hero::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.65)}
 .hero>*{position:relative;z-index:1}
 .hero h1{font-size:32px;line-height:1.1}
 .hero h1 span{color:#ffb300}
 .hero p{color:#eee;margin:12px 0 18px}
 .card{background:#2d1a0e;border-radius:14px;overflow:hidden;text-align:center;display:block}
-.card img{width:100%;height:130px;object-fit:cover;display:block}
-.card b{display:block;padding:10px 6px 2px;font-size:14px}
+.card img{width:100%;height:130px;object-fit:cover;display:block;background:#3a2415}
+.card b{display:block;padding:10px 6px 2px;font-size:14px;min-height:36px;line-height:1.2}
 .card small{display:block;padding-bottom:10px;color:#ffb300}
 </style>
 </head>
@@ -38,72 +38,23 @@ a{text-decoration:none;color:#fff}
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
 
 <a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20I%20want%20Biltong">
-<img src="biltong.jpg" alt="Biltong"><b>Biltong & Meat Snacks</b><small>Shop Now →</small></a>
+<img src="biltong.jpg" onerror="this.src='braai-meat.jpg'" alt="Biltong"><b>Biltong & Meat Snacks</b><small>Shop Now →</small></a>
 
 <a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20I%20want%20Nuts">
-<img src="nuts.jpg" alt="Nuts"><b>Nuts & Snack Mixes</b><small>Shop Now →</small></a>
+<img src="nuts.jpg" onerror="this.src='biltong.jpg'" alt="Nuts"><b>Nuts & Snack Mixes</b><small>Shop Now →</small></a>
 
 <a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20I%20want%20Braai%20Accessories">
-<img src="accessories.jpg" alt="Accessories"><b>Braai Accessories</b><small>Shop Now →</small></a>
-
+<img src="accessories.jpg" onerror="this.src='biltong.jpg'" alt="Accessories"><b>Braai Accessories</b><small>Shop Now →</small></a>
 <a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20I%20want%20Braai%20Meat">
-<img src="braai-meat.jpg" alt="Braai Meat"><b>Braai Meat</b><small>Shop Now →</small></a>
+<img src="braai-meat.jpg" onerror="this.src='biltong.jpg'" alt="Braai Meat"><b>Braai Meat</b><small>Shop Now →</small></a>
 
 <a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20I%20want%20Boerewors">
-<img src="boerewors.jpeg" alt="Boerewors"><b>Frozen Boerewors & Burgers</b><small>Shop Now →</small></a>
-
-<a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20I%20want%20Platters">
-<img src="platters.jpg" alt="Platters"><b>Biltong Platters</b><small>Shop Now →</small></a>
-
-</div>
-</div>
-<div style="padding:0 14px 18px">
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
-
-<a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20I%20want%20Sweets">
-<img src="sweets.jpeg" alt="Sweets"><b>Children's Party Sweets</b><small>Shop Now →</small></a>
-
-<a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20I%20want%20Water">
-<img src="water.png" alt="Water"><b>Water Purification</b><small>Shop Now →</small></a>
-
-<a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20Corporate%20Gifts">
-<img src="gift.jpeg" alt="Gifts"><b>Corporate Gifts</b><small>Shop Now →</small></a>
-
+<img src="boerewors.jpeg" onerror="this.src='braai-meat.jpg'" alt="Boerewors"><b>Frozen Boerewors & Burgers</b><small>
 <a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20T-Shirts">
-<img src="tshirts.jpg" alt="T-Shirts"><b>Bespoke T-Shirts</b><small>Shop Now →</small></a>
+<img src="tshirts.jpg" onerror="this.src='biltong.jpg'" alt="T-Shirts"><b>Bespoke T-Shirts</b><small>Shop Now →</small></a>
 
 <a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20I%20want%20Biltong%20Cutters">
-<img src="cutters.jpeg" alt="Cutters"><b>Bespoke Biltong Cutters</b><small>Shop Now →</small></a>
-
-<a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20I%20want%20Curing%20Box">
-<img src="curing.jpg" alt="Curing Box"><b>Biltong Curing Boxes</b><small>Shop Now →</small></a>
-
-</div>
-</div>
-
-<div style="padding:10px 14px 20px;text-align:center">
-<h3 style="margin-bottom:8px">Why Bricyn?</h3>
-<p style="color:#ccc;font-size:14px">✅ Fresh Daily &nbsp; ✅ Durban Based &nbsp; ✅ Fast WhatsApp Ordering</p>
-</div>
-
-<div style="padding:20px 14px;text-align:center;font-size:13px;color:#ccc;background:#1a0f08">
-<b style="color:#fff;font-size:16px">BRICYN BRAAI</b><br>
-Biltong & Boerie Rolls | Durban, KZN<br><br>
-📞 075 121 0800<br>
-📍 Durban, KwaZulu-Natal<br><br>
-© 2026 Bricyn Braai. All Rights Reserved.
-</div>
-<a id="waBtn" href="https://wa.me/27751210800?text=Hi%20Bricyn%20Braai!%20I%20want%20to%20order" style="position:fixed;bottom:20px;right:20px;width:60px;height:60px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:32px;z-index:999;box-shadow:0 4px 15px rgba(0,0,0,.5);cursor:grab;touch-action:none">💬</a>
-<script>
-let btn=document.getElementById('waBtn');
-let x=0,y=0,sx=0,sy=0,drag=false;
-btn.addEventListener('touchstart',e=>{drag=true;let t=e.touches[0];sx=t.clientX;sy=t.clientY;x=btn.offsetLeft;y=btn.offsetTop;});
-btn.addEventListener('touchmove',e=>{if(!drag)return;e.preventDefault();let t=e.touches[0];btn.style.left=(x+t.clientX-sx)+'px';btn.style.top=(y+t.clientY-sy)+'px';btn.style.right='auto';btn.style.bottom='auto';},{passive:false});
-btn.addEventListener('touchend',()=>drag=false);
-btn.addEventListener('mousedown',e=>{drag=true;sx=e.clientX;sy=e.clientY;x=btn.offsetLeft;y=btn.offsetTop;});
-document.addEventListener('mousemove',e=>{if(!drag)return;btn.style.left=(x+e.clientX-sx)+'px';btn.style.top=(y+e.clientY-sy)+'px';btn.style.right='auto';btn.style.bottom='auto';});
-document.addEventListener('mouseup',()=>drag=false);
-</script>
-  
-</body>
-</html>
+<img src="cutters.jpeg" onerror="this.src='biltong.jpg'" alt="Cutters"><b>Bespoke Biltong Cutters</b><small>Shop Now →</small></a>
+<!-- POPUP - Shows after 3 seconds -->
+<div id="popup" style="display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.75);z-index:1000;align-items:center;justify-content:center;padding:20px">
+<div style="background:#2d1a0e;border-radius:16px;padding:24px 20px;text-align:center;max-width:340px;width:100%;position:relative;border:2px solid #ffb300">
