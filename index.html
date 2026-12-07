@@ -43,13 +43,25 @@ a{text-decoration:none;color:#fff}
 <a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20I%20want%20Nuts">
 <img src="nuts.jpg" alt="Nuts"><b>Nuts & Snack Mixes</b><small>Shop Now →</small></a>
 
-<a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20I%20want%20Accessories">
-<img src="accessories.jpg" alt="Access
+<a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20I%20want%20Braai%20Accessories">
+<img src="accessories.jpg" alt="Accessories"><b>Braai Accessories</b><small>Shop Now →</small></a>
+
+<a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20I%20want%20Braai%20Meat">
+<img src="braai-meat.jpg" alt="Braai Meat"><b>Braai Meat</b><small>Shop Now →</small></a>
+
+<a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20I%20want%20Boerewors">
+<img src="boerewors.jpeg" alt="Boerewors"><b>Frozen Boerewors & Burgers</b><small>Shop Now →</small></a>
+
+<a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20I%20want%20Platters">
+<img src="platters.jpg" alt="Platters"><b>Biltong Platters</b><small>Shop Now →</small></a>
+
+</div>
+</div>
 <div style="padding:0 14px 18px">
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
 
 <a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20I%20want%20Sweets">
-<img src="sweets.jpg" alt="Sweets"><b>Children's Party Sweets</b><small>Shop Now →</small></a>
+<img src="sweets.jpeg" alt="Sweets"><b>Children's Party Sweets</b><small>Shop Now →</small></a>
 
 <a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20I%20want%20Water">
 <img src="water.png" alt="Water"><b>Water Purification</b><small>Shop Now →</small></a>
@@ -57,7 +69,7 @@ a{text-decoration:none;color:#fff}
 <a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20Corporate%20Gifts">
 <img src="gift.jpeg" alt="Gifts"><b>Corporate Gifts</b><small>Shop Now →</small></a>
 
-<a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20I%20want%20T-Shirts">
+<a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20T-Shirts">
 <img src="tshirts.jpg" alt="T-Shirts"><b>Bespoke T-Shirts</b><small>Shop Now →</small></a>
 
 <a class="card" href="https://wa.me/27751210800?text=Hi%20Bricyn!%20I%20want%20Biltong%20Cutters">
@@ -92,77 +104,6 @@ btn.addEventListener('mousedown',e=>{drag=true;sx=e.clientX;sy=e.clientY;x=btn.o
 document.addEventListener('mousemove',e=>{if(!drag)return;btn.style.left=(x+e.clientX-sx)+'px';btn.style.top=(y+e.clientY-sy)+'px';btn.style.right='auto';btn.style.bottom='auto';});
 document.addEventListener('mouseup',()=>drag=false);
 </script>
-<!-- POPUP AD START -->
-<style>
-  #bricynPopup {
-    display: none;
-    position: fixed;
-    top: 0; left: 0;
-    width: 100%; height: 100%;
-    background: rgba(0,0,0,0.7);
-    z-index: 9999;
-    justify-content: center;
-    align-items: center;
-  }
-  #bricynPopupBox {
-    background: #1a0f08;
-    color: white;
-    padding: 25px;
-    border-radius: 16px;
-    text-align: center;
-    width: 90%;
-    max-width: 350px;
-    border: 2px solid #ffb300;
-  }
-  #bricynPopupBox h2 { color: #ffb300; margin: 0 0 10px 0; }
-  #bricynPopupBox p { margin: 0 0 15px 0; }
-  #bricynPopupClose {
-    background: #ccc;
-    color: black;
-    border: none;
-    padding: 8px 16px;
-    border-radius: 8px;
-    margin-right: 8px;
-    cursor: pointer;
-  }
-  #bricynPopupOrder {
-    background: #25D366;
-    color: white;
-    border: none;
-    padding: 8px 16px;
-    border-radius: 8px;
-    text-decoration: none;
-    display: inline-block;
-  }
-</style>
-
-<div id="bricynPopup">
-  <div id="bricynPopupBox">
-    <h2>🔥 TODAY'S SPECIAL 🔥</h2>
-    <p><b>Biltong & Boerie Rolls</b><br>Fresh & Hot - Order Now!</p>
-    <button id="bricynPopupClose">Close</button>
-    <a id="bricynPopupOrder" href="https://wa.me/277XXXXXXXXX?text=Hi%20Bricyn!%20I%20want%20to%20order%20the%20special">Order on WhatsApp</a>
-  </div>
-</div>
-
-<script>
-  // Show popup after 3 seconds
-  setTimeout(function() {
-    document.getElementById('bricynPopup').style.display = 'flex';
-  }, 3000);
-
-  // Close button
-  document.getElementById('bricynPopupClose').onclick = function() {
-    document.getElementById('bricynPopup').style.display = 'none';
-  };
-
-  // Close if they click outside the box
-  document.getElementById('bricynPopup').onclick = function(e) {
-    if (e.target.id === 'bricynPopup') {
-      document.getElementById('bricynPopup').style.display = 'none';
-    }
-  };
-</script>
-<!-- POPUP AD END -->
+  
 </body>
 </html>
